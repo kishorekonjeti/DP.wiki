@@ -1,8 +1,7 @@
-Welcome to the DP wiki!
+ 
 
 Next Greater Element
-Last Updated: 24-07-2019
-Given an array, print the Next Greater Element (NGE) for every element. The Next greater Element for an element x is the first greater element on the right side of x in array. Elements for which no greater element exist, consider next greater element as -1.
+ Given an array, print the Next Greater Element (NGE) for every element. The Next greater Element for an element x is the first greater element on the right side of x in array. Elements for which no greater element exist, consider next greater element as -1.
 
 Examples:
 
