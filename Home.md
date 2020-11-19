@@ -18,5 +18,6 @@ Element       NGE
 
 https://www.geeksforgeeks.org/window-sliding-technique/
 https://www.geeksforgeeks.org/next-greater-element/?ref=lbp
+https://www.youtube.com/watch?v=MK-NZ4hN7rs  , https://stackoverflow.com/questions/8269916/what-is-sliding-window-algorithm-examples
 
 
