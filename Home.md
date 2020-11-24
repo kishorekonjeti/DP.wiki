@@ -21,4 +21,50 @@ https://www.geeksforgeeks.org/window-sliding-technique/
 https://www.geeksforgeeks.org/next-greater-element/?ref=lbp
 https://www.youtube.com/watch?v=MK-NZ4hN7rs  , https://stackoverflow.com/questions/8269916/what-is-sliding-window-algorithm-examples
 
+#longestDistinctSubString
+static String longestDistinctSubString(String s) {
+	Map<Character, Integer /* pos */ > map = new HashMap<>();
+	String best = s.substring(0, 1); // first char so we don't have to worry about null
+	int start = 0;
+	int i = 0;
+
+	while (i<s.length()) {
+		Integer pos = map.get(s.charAt(i));
+		if (pos == null) // distinct char
+		{
+			map.put(s.charAt(i), i);
+			i++;
+		} else // duplicate char
+		{
+			if (i - start > best.length()) {
+				best = s.substring(start, i);
+			}
+			start = pos + 1;
+			map.clear(); // reset
+			i = start; // jump back to the char in front of the duplicate char
+		}
+	}
+	if (i - start > best.length()) {
+		best = s.substring(start, i);
+	}
+
+	return best;
+}
+def lengthOfLongestSubstring(s) :
+        d = set()
+        l = r = res = 0
+      
+        n = len(s)
+        
+        while l < n and r < n :
+            if s[r] not in d:
+                d.add(s[r])
+                r += 1
+                res = max(res, r-l)
+            else :
+                d.remove(s[l])
+                l += 1
+        
+        return res
+
 
