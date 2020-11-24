@@ -14,7 +14,8 @@ Element       NGE
    2      -->   25
    25     -->   -1
 
-
+Find the longest common substring in two  strings
+https://www.youtube.com/watch?v=Lj90FqNCIJE&feature=emb_logo
 
 https://www.geeksforgeeks.org/window-sliding-technique/
 https://www.geeksforgeeks.org/next-greater-element/?ref=lbp
